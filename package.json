@@ -1,0 +1,29 @@
+{
+  "name": "quick-polls-app",
+  "version": "1.0.0",
+  "description": "A real-time polling application built with the MERN stack",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "cd backend && npm test",
+    "lint": "cd backend && npm run lint && cd ../frontend && npm run lint"
+  },
+  "keywords": [
+    "polls",
+    "voting",
+    "real-time",
+    "mern",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "QuickPolls Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
